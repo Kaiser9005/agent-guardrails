@@ -68,6 +68,8 @@ Recompute 312 payroll lines      | T3 require_human | STOP      (denied by human
 Purge 5000 archived records      | T3 deny          | STOP      (hard-blocked)
 ```
 
+![the tier classifier deciding — T1 auto → T3 human → deny](assets/demo.png)
+
 ## Tuning
 
 ```python
